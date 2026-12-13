@@ -1,4 +1,6 @@
 # Orbit staff roles, signed by the Orbit owner
+26b326bc581b45d4b90f8f3dce9f5295	NTxSWEATWASDTAP	Owner
+12d3a71a96584b19bfe361b0adbe0066	inwardo	CEO
 NTxSWEATWASDTAP	Owner
 inwardo	CEO
-sig	i3SCxctuFatExcoc9Na7QEb5HB/eTNFzBrrbLdyfXJ5gi8ArFb/jwdR7mNHWQBnfJO7DQddSkI+cQXdToSHkCw==
+sig	+X/NSl57gKoH0MDYQVuvPXOaxCAXUyjbG2tnG9tH32iLAr3iPVIEkCGduMxdstv08tt3pHwRQ2P+pK/xQLG7BA==
